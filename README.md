@@ -55,9 +55,3 @@
 
 <br><br>
 
-<p align="center">
-    <h2>GitHub Stats</h2>
-</p>
-
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=Hosseinshakouri&show_icons=true&theme=radical" alt="Hosseinshakouri's GitHub stats"></p>
-
